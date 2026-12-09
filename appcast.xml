@@ -3,10 +3,10 @@
     <channel>
         <title>Commit+</title>
         <item>
-            <title>1.1.28</title>
-            <pubDate>Sat, 28 Nov 2026 07:21:57 +0000</pubDate>
-            <sparkle:version>57</sparkle:version>
-            <sparkle:shortVersionString>1.1.28</sparkle:shortVersionString>
+            <title>1.1.29</title>
+            <pubDate>Wed, 09 Dec 2026 04:25:59 +0000</pubDate>
+            <sparkle:version>58</sparkle:version>
+            <sparkle:shortVersionString>1.1.29</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
 Changes since `v1.1.27`.
@@ -15,8 +15,8 @@ Changes since `v1.1.27`.
 
 - **Commit+ AI and account services** — Commit+ AI, signing in to your account on the web, and deleting your account now connect to the new Commit+ servers in Singapore. Earlier versions can no longer reach these services, so update to keep using them.
 
-[Compare v1.1.27 to v1.1.28](https://github.com/Commit-Plus/commit-plus/compare/v1.1.27...v1.1.28)]]></description>
-            <enclosure url="https://github.com/Commit-Plus/commit-plus/releases/download/v1.1.28/Commit+-1.1.28-arm64.zip" length="35453431" type="application/octet-stream" sparkle:edSignature="n94JgmL7Vp7fVZ9TReWPOZt+1Zbydh1Jqz+U4jI5w0Of7ceIE4Oi94LFgoMkSXKQUg+s4+tSFm366UrAjZcNBg=="/>
+[Compare v1.1.27 to v1.1.29](https://github.com/Commit-Plus/commit-plus/compare/v1.1.27...v1.1.29)]]></description>
+            <enclosure url="https://github.com/Commit-Plus/commit-plus/releases/download/v1.1.29/Commit+-1.1.29-arm64.zip" length="35473002" type="application/octet-stream" sparkle:edSignature="wuTAY0Q6JDoP4/XKYrEujB3J1Xy7GoKtJ5tEu99iC0ougNZMLQL170PxwO3nVX6jV1wG/sn2g87qmJ3Nqw3SBg=="/>
         </item>
     </channel>
 </rss>
